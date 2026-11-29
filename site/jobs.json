@@ -1,13 +1,10 @@
 {
- "updated": "2026-11-28T19:59Z",
- "count": 279,
+ "updated": "2026-11-29T01:07Z",
+ "count": 278,
  "added": [
-  "95790542",
-  "95796343",
-  "95814435",
-  "96183117"
+  "95821498"
  ],
- "removed": 8,
+ "removed": 2,
  "jobs": [
   {
    "id": "96183117",
@@ -4542,6 +4539,32 @@
    "first_seen": "2026-11-13T08:41Z"
   },
   {
+   "id": "95821498",
+   "title": "Senior Software Engineer - C/C++",
+   "company": "Garmin",
+   "location": "Grey Lynn, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-11T02:43:25Z",
+   "teaser": "Help us revolutionise the marine industry with your C/C++ skills! Join our team as a Software Engineer and make a splash with innovative solutions.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Elevate your career with a global leader and join a very supportive team",
+    "Join a collaborative & innovative workplace where your contributions are valued",
+    "Great culture & benefits, hybrid work options, and career growth opportunities"
+   ],
+   "categories": [
+    "mobile"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/95821498",
+   "first_seen": "2026-11-29T01:07Z"
+  },
+  {
    "id": "95817810",
    "title": "Senior Ecommerce Developer",
    "company": "Jumpflex",
@@ -7062,58 +7085,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95593303",
    "first_seen": "2026-11-14T15:56Z"
-  },
-  {
-   "id": "95588616",
-   "title": "Principal Product Designer - Motors",
-   "company": "Trade Me",
-   "location": "Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-10-29T22:03:25Z",
-   "teaser": "Own the Motors design vision, lead a talented team and craft experiences Kiwi drivers will love.  A fantastic role to really shape your career.",
-   "classification": "Information & Communication Technology / Product Management & Development",
-   "bullets": [
-    "Lead the Motors design team and shape the UX vision for Kiwi vehicle journeys",
-    "Hands-on design leadership driving impactful experiences across web and apps",
-    "Champion design craft and lead designers"
-   ],
-   "categories": [
-    "uiux"
-   ],
-   "inz": "accredited",
-   "inz_name": "TRADE ME LIMITED",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95588616",
-   "first_seen": "2026-11-13T08:49Z"
-  },
-  {
-   "id": "95588082",
-   "title": "WordPress Developer",
-   "company": "Evolve Recruitment Group",
-   "location": "Auckland",
-   "work_type": "Contract/Temp",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-10-29T21:21:37Z",
-   "teaser": "Maintain and enhance a busy WordPress website, supporting landing pages, Elementor, and Gravity Forms during a major CRM transformation.",
-   "classification": "Information & Communication Technology / Web Development & Production",
-   "bullets": [
-    "Initial 6-month contract with potential for extension to 12 months",
-    "Work Across NZ & AU Digital Initiatives During a Major CRM Transformation",
-    "Variety, Autonomy & Fast-Moving Projects in a Business-Critical Role"
-   ],
-   "categories": [
-    "mobile"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95588082",
-   "first_seen": "2026-11-15T19:48Z"
   }
  ]
 }
