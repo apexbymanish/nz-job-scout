@@ -1,23 +1,120 @@
 {
- "updated": "2026-11-30T04:13Z",
- "count": 281,
+ "updated": "2026-11-30T15:29Z",
+ "count": 285,
  "added": [
-  "96084703",
-  "96188808",
-  "96188861",
-  "96189865",
-  "96190757",
-  "96191434",
-  "96192876",
-  "96193104",
-  "96193184",
-  "96193207",
-  "96193831",
-  "96195206",
-  "96195757"
+  "95871373",
+  "96197590",
+  "96198167",
+  "96198198",
+  "96198223"
  ],
- "removed": 3,
+ "removed": 1,
  "jobs": [
+  {
+   "id": "96198223",
+   "title": "Senior Firmware Engineer",
+   "company": "Halter",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T05:32:26Z",
+   "teaser": "Build the embedded firmware and wireless comms behind the Halter collar, running on a large live fleet of cattle in all weather.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Employee stock ownership plan",
+    "Work on engineering problems at a global scale",
+    "Unlimited paid annual leave"
+   ],
+   "categories": [
+    "mobile",
+    "server"
+   ],
+   "inz": "accredited",
+   "inz_name": "HALTER LIMITED",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96198223",
+   "first_seen": "2026-11-30T15:29Z"
+  },
+  {
+   "id": "96198198",
+   "title": "Senior C++ Engineer - Embedded Animal Guidance",
+   "company": "Halter",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T05:31:09Z",
+   "teaser": "Own the virtual fencing logic on the Halter collar that decides when and how to guide each animal, in modern C++ on FreeRTOS.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Employee stock ownership plan",
+    "Work on engineering problems at a global scale",
+    "Unlimited paid annual leave"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "accredited",
+   "inz_name": "HALTER LIMITED",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96198198",
+   "first_seen": "2026-11-30T15:29Z"
+  },
+  {
+   "id": "96198167",
+   "title": "Technical Lead (Architecture, Security & AI-Driven Development)",
+   "company": "Cervin Holdings",
+   "location": "Ponsonby, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T05:29:55Z",
+   "teaser": "Lead the technology behind health platforms used across NZ and Australia, and still build hands-on. A family company with 35+ years in health.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Own architecture, security and AI-driven delivery",
+    "Senior role reporting directly to the CTO",
+    "Shape how a growing healthtech builds software"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96198167",
+   "first_seen": "2026-11-30T15:29Z"
+  },
+  {
+   "id": "96197590",
+   "title": "Senior Product Engineer (AI-Driven Development)",
+   "company": "Cervin Holdings",
+   "location": "Ponsonby, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T05:01:48Z",
+   "teaser": "Work with clients and clinicians to find the real need, then deliver it. A family company with 35+ years in the health industry.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Decide what gets built, then build it",
+    "Products used across NZ and Australia",
+    "AI-driven development is how we work"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96197590",
+   "first_seen": "2026-11-30T15:29Z"
+  },
   {
    "id": "96195757",
    "title": "Data Engineer",
@@ -2473,32 +2570,6 @@
    "first_seen": "2026-11-24T05:20Z"
   },
   {
-   "id": "96071617",
-   "title": "Senior Platform Specialist - Corporate",
-   "company": "Mercury",
-   "location": "Newmarket, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-24T00:27:37Z",
-   "teaser": "Shape the Microsoft 365 platforms our people rely on, combining technical leadership with hands-on delivery, AI and automation.",
-   "classification": "Information & Communication Technology / Networks & Systems Administration",
-   "bullets": [
-    "Flexibility to be based in Auckland, Tauranga or Hamilton",
-    "Shape solutions, mentor others and drive AI and automation",
-    "Excellent benefits including additional leave & WFH flexibility"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96071617",
-   "first_seen": "2026-11-29T17:12Z"
-  },
-  {
    "id": "96070441",
    "title": "Staff Engineer",
    "company": "DataTorque",
@@ -3228,7 +3299,7 @@
   {
    "id": "96012335",
    "title": "Senior Data Engineer",
-   "company": "Westpac Bank",
+   "company": "Westpac",
    "location": "Auckland CBD, Auckland",
    "work_type": "Full time",
    "arrangement": "Hybrid",
@@ -4008,7 +4079,7 @@
   {
    "id": "95936728",
    "title": "Information Security Engineer",
-   "company": "Westpac Bank",
+   "company": "Westpac",
    "location": "Auckland CBD, Auckland",
    "work_type": "Full time",
    "arrangement": "Hybrid",
@@ -4502,6 +4573,28 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95872288",
    "first_seen": "2026-11-13T08:41Z"
+  },
+  {
+   "id": "95871373",
+   "title": "Solution Architect - CONTRACT",
+   "company": "Robert Half",
+   "location": "Auckland",
+   "work_type": "Contract/Temp",
+   "arrangement": "Hybrid",
+   "salary": "$120.00 - $140.00 p.h.",
+   "listed": "2026-11-13T02:02:59Z",
+   "teaser": "Solution Architect contract to assess and define a future-state platform covering hosting, security, integrations, and roadmap.",
+   "classification": "Information & Communication Technology / Architects",
+   "bullets": [],
+   "categories": [
+    "mobile"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/95871373",
+   "first_seen": "2026-11-30T15:29Z"
   },
   {
    "id": "95869805",
@@ -7078,7 +7171,7 @@
    ],
    "inz": "accredited",
    "inz_name": "WINDCAVE",
-   "visa_mention": false,
+   "visa_mention": true,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95626422",
    "first_seen": "2026-11-13T08:49Z"
