@@ -1,20 +1,329 @@
 {
- "updated": "2026-11-29T23:09Z",
- "count": 271,
+ "updated": "2026-11-30T04:13Z",
+ "count": 281,
  "added": [
-  "96187420",
-  "96187526",
-  "96187538",
-  "96187598",
-  "96187692",
-  "96187722",
-  "96187927",
-  "96188362",
-  "96188371",
-  "96188539"
+  "96084703",
+  "96188808",
+  "96188861",
+  "96189865",
+  "96190757",
+  "96191434",
+  "96192876",
+  "96193104",
+  "96193184",
+  "96193207",
+  "96193831",
+  "96195206",
+  "96195757"
  ],
- "removed": 5,
+ "removed": 3,
  "jobs": [
+  {
+   "id": "96195757",
+   "title": "Data Engineer",
+   "company": "Potentia",
+   "location": "Dunedin Central, Otago",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "Base salary + KiwiSaver + Insurances",
+   "listed": "2026-11-30T03:58:05Z",
+   "teaser": "Own a modern data platform, lead data engineering, and shape trusted insights",
+   "classification": "Information & Communication Technology / Business/Systems Analysts",
+   "bullets": [
+    "Own a modern data platform & shape its future direction",
+    "Lead data work across a complex operational",
+    "Join a collaborative IT team where your decisions will have real impact"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "not matched",
+   "inz_name": "INNATE POTENTIAL LIMITED",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96195757",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96195206",
+   "title": "Product Owner Digital Workplace Systems",
+   "company": "New Zealand Customs Service",
+   "location": "Wellington Central, Wellington",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T03:42:44Z",
+   "teaser": "Shape the digital workplace at Customs. Are you passionate about",
+   "classification": "Information & Communication Technology / Product Management & Development",
+   "bullets": [],
+   "categories": [
+    "product"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96195206",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96193831",
+   "title": "Senior Software Engineer",
+   "company": "BrightSpark Recruitment",
+   "location": "Greenlane, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "Good salary + bonus scheme + benefits",
+   "listed": "2026-11-30T03:03:47Z",
+   "teaser": "Join a genuinely collaborative engineering culture where technical excellence, continuous improvement, and customer outcomes are valued equally",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Most senior engineer in a passionate and talented team",
+    "Hybrid working/great culture",
+    "Supportive leadership and upskilling opportunuties"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96193831",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96193207",
+   "title": "Full Stack Developer (.NET)",
+   "company": "Robert Half",
+   "location": "East Tamaki, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-11-30T02:45:51Z",
+   "teaser": "This role will play a pivotal role in designing, developing and supporting both internal & external solutions; C#/.Net/React/Azure/SQL/AI workflows!",
+   "classification": "Information & Communication Technology / Developers/Programmers",
+   "bullets": [],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96193207",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96193184",
+   "title": "Pega Architects and Engineers - Remote Options + Overseas Applicants Welcome",
+   "company": "Collada",
+   "location": "Auckland",
+   "work_type": "Full time",
+   "arrangement": "Remote",
+   "salary": "",
+   "listed": "2026-11-30T02:45:05Z",
+   "teaser": "One of NZ's largest banks is building its own Pega team in Auckland. Modern Pega (Constellation, GenAI, Agents). Visa help available, start ASAP.",
+   "classification": "Information & Communication Technology / Consultants",
+   "bullets": [
+    "One of NZ's largest banks building its own Pega team",
+    "Modern Pega: Constellation, GenAI, Agents",
+    "Visa help available, start ASAP"
+   ],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96193184",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96193104",
+   "title": "Platform Engineer (Kubernetes)",
+   "company": "Younity",
+   "location": "Wellington Central, Wellington",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-11-30T02:41:53Z",
+   "teaser": "Our client in the public sector is looking for an experienced Platform Engineer with Kubernetes experience to join its Digital and Technology team.",
+   "classification": "Information & Communication Technology / Other",
+   "bullets": [
+    "Permanent position",
+    "Kubernetes expereince",
+    "Flexible work environment"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "not found",
+   "inz_name": "No results",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96193104",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96192876",
+   "title": "Senior/Lead Software Engineer (Embedded C++)",
+   "company": "Caterpillar",
+   "location": "Christchurch Central, Canterbury",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "+ Bonus",
+   "listed": "2026-11-30T02:34:08Z",
+   "teaser": "We are seeking a Senior or Lead Software Engineer with strong product instinct and deep expertise in embedded C++. Apply today",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Own end-to-end implementation of key product initiatives",
+    "Partner with Product, Technical Stewards, Design, and Customer Interface teams",
+    "Comprehensive training"
+   ],
+   "categories": [
+    "mobile",
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96192876",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96191434",
+   "title": "Full Stack Software Engineer",
+   "company": "Chapman Tripp",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "Competitive salary, healthcare/wellbeing allowance",
+   "listed": "2026-11-30T01:49:06Z",
+   "teaser": "Join Chapman Tripp's Digital & AI team, crafting innovative tools to enhance legal services and drive efficiency with cutting-edge technology.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Exposure to cutting-edge AI in a leading large law firm",
+    "Direct impact on legal tech innovation and service delivery excellence",
+    "Collaborative team with growth and development opportunities"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96191434",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96190757",
+   "title": "Test Manager / Test Lead",
+   "company": "Younity",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Contract/Temp",
+   "arrangement": "Hybrid",
+   "salary": "$100 - $110 p/h + GST",
+   "listed": "2026-11-30T01:21:47Z",
+   "teaser": "Bring teams together, shape the testing approach and guide go-live readiness across a complex banking programme. Auckland contract.",
+   "classification": "Information & Communication Technology / Testing & Quality Assurance",
+   "bullets": [
+    "Take ownership of testing across multiple systems and workstreams",
+    "Auckland CBD / Hybrid working",
+    "Contract to September 2027, with potential for a 4-5 month extension"
+   ],
+   "categories": [
+    "fintech",
+    "server"
+   ],
+   "inz": "not found",
+   "inz_name": "No results",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96190757",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96189865",
+   "title": "Senior Software Developer",
+   "company": "Freightways",
+   "location": "Penrose, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-30T00:35:19Z",
+   "teaser": "Senior developer to build customers new platform from scratch, using AI agents to deliver it and setting the standard for other teams.",
+   "classification": "Information & Communication Technology / Developers/Programmers",
+   "bullets": [
+    "Small startup-style team creating new experiences, backed by an NZX-listed group",
+    "Lead agentic AI development and help other developers work the same way",
+    "Full-stack .NET/C#, React and SQL on AWS and Azure, based in Penrose"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96189865",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96188861",
+   "title": "Software Developer",
+   "company": "Talent Evolved",
+   "location": "Christchurch Central, Canterbury",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "Base + ESOP + flexible work",
+   "listed": "2026-11-29T23:20:16Z",
+   "teaser": "Be one of two developers building Docxedo. Own our DevOps, ship features end to end using Python & React. Help shape our architecture & how we scale.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Looking for an intermediate - senior Software Developer to join an existing team",
+    "Values-led & NZ-based growing start-up building software solutions for law firms",
+    "Enjoy hybrid working from our Christchurch HQ+professional development built in"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": true,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96188861",
+   "first_seen": "2026-11-30T04:13Z"
+  },
+  {
+   "id": "96188808",
+   "title": "Data Engineer",
+   "company": "Greater Wellington Regional Council",
+   "location": "Wellington Central, Wellington",
+   "work_type": "Contract/Temp",
+   "arrangement": "",
+   "salary": "$93,380 to $140,070, incl. all benefits.",
+   "listed": "2026-11-29T23:16:24Z",
+   "teaser": "Turn data into impact. Build trusted data solutions that drive insight, enable innovation, and support smarter decision-making.",
+   "classification": "Information & Communication Technology / Other",
+   "bullets": [
+    "Passion for Data Engineering",
+    "Love helping people understand the value of data insights",
+    "Join a high performing and valued team"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": true,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96188808",
+   "first_seen": "2026-11-30T04:13Z"
+  },
   {
    "id": "96188539",
    "title": "Software Engineer",
@@ -741,7 +1050,7 @@
   },
   {
    "id": "96139092",
-   "title": "Manager Software Development",
+   "title": "Software Development Manager",
    "company": "Potentia",
    "location": "Wellington",
    "work_type": "Full time",
@@ -1756,32 +2065,6 @@
    "first_seen": "2026-11-25T00:43Z"
   },
   {
-   "id": "96099835",
-   "title": "Team Lead - External Applications (AI-First)",
-   "company": "Talent Army",
-   "location": "Wellington",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-24T19:58:27Z",
-   "teaser": "Lead a talented dev team into AI-first delivery. Build faster, smarter and safer, and be the change-maker this department is looking for.",
-   "classification": "Information & Communication Technology / Team Leaders",
-   "bullets": [
-    "Lead the shift to AI-built applications",
-    "Hands-on leadership of a team of five developers and sysadmins",
-    "Purpose-driven department, real impact for New Zealand"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96099835",
-   "first_seen": "2026-11-25T00:43Z"
-  },
-  {
    "id": "96099492",
    "title": "Data Engineer - Fixed Term, Auckland",
    "company": "New Zealand Blood Service",
@@ -1907,6 +2190,32 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96094695",
    "first_seen": "2026-11-24T16:07Z"
+  },
+  {
+   "id": "96084703",
+   "title": "Senior Integration Engineer",
+   "company": "First Focus IT",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Contract/Temp",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-11-24T05:03:16Z",
+   "teaser": "Integrate, secure and optimise complex IT environments. Bring your senior engineering expertise to First Focus NZ!",
+   "classification": "Information & Communication Technology / Engineering - Network",
+   "bullets": [
+    "12-month contract | Competitive pay | Senior technical ownership",
+    "Infrastructure integration | Cybersecurity | Cloud technologies",
+    "Diverse IT environments | Expert colleagues | Supportive culture"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96084703",
+   "first_seen": "2026-11-30T04:13Z"
   },
   {
    "id": "96082582",
@@ -3344,28 +3653,6 @@
    "first_seen": "2026-11-19T01:30Z"
   },
   {
-   "id": "95963758",
-   "title": "Senior .NET / Azure Technical Lead - Part-time Contract",
-   "company": "Desertfire Online",
-   "location": "Waiheke Island, Auckland",
-   "work_type": "Contract/Temp",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-18T03:26:58Z",
-   "teaser": "Take technical ownership of an established .NET/Azure software platform and help us modernise it for the future.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95963758",
-   "first_seen": "2026-11-18T11:38Z"
-  },
-  {
    "id": "95963627",
    "title": "Intermediate Software Developer",
    "company": "Digital Garage",
@@ -4370,32 +4657,6 @@
    "first_seen": "2026-11-28T03:26Z"
   },
   {
-   "id": "95841275",
-   "title": "Senior Software Engineer",
-   "company": "TEKsystems",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Contract/Temp",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-11T22:49:08Z",
-   "teaser": "\"Senior Software Engineer\" OR \"Software Developer\" OR \"Software Engineer\" OR \"Full Stack Developer\" OR  \" Full Stack Engineer\"",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "8+ years .NET",
-    "Must have Angular 18 or above",
-    "Competitive hourly rate"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95841275",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
    "id": "95840276",
    "title": "Senior .Net Developer | to $165k + Benefits",
    "company": "Enterprise Technology Recruitment",
@@ -4534,8 +4795,7 @@
     "Great culture & benefits, hybrid work options, and career growth opportunities"
    ],
    "categories": [
-    "mobile",
-    "server"
+    "mobile"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -4557,8 +4817,7 @@
    "classification": "Information & Communication Technology / Web Development & Production",
    "bullets": [],
    "categories": [
-    "mobile",
-    "server"
+    "mobile"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -4606,8 +4865,7 @@
     "Establish reusable RAG, coding agents, and production LLM platforms"
    ],
    "categories": [
-    "mobile",
-    "server"
+    "mobile"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -6820,7 +7078,7 @@
    ],
    "inz": "accredited",
    "inz_name": "WINDCAVE",
-   "visa_mention": true,
+   "visa_mention": false,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95626422",
    "first_seen": "2026-11-13T08:49Z"
