@@ -1,11 +1,8 @@
 {
- "updated": "2026-12-05T11:54Z",
- "count": 277,
- "added": [
-  "95937047",
-  "96314740"
- ],
- "removed": 3,
+ "updated": "2026-12-05T19:50Z",
+ "count": 273,
+ "added": [],
+ "removed": 4,
  "jobs": [
   {
    "id": "96314740",
@@ -1032,7 +1029,8 @@
     "Deliver insights from complex enterprise data"
    ],
    "categories": [
-    "fintech"
+    "fintech",
+    "server"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -1183,7 +1181,8 @@
     "Shape customer network solutions"
    ],
    "categories": [
-    "fintech"
+    "fintech",
+    "server"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -1209,7 +1208,8 @@
     "Shape customer network solutions"
    ],
    "categories": [
-    "fintech"
+    "fintech",
+    "server"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -2550,32 +2550,6 @@
    "first_seen": "2026-11-27T03:03Z"
   },
   {
-   "id": "94904572",
-   "title": "Solution Architect",
-   "company": "Datacom",
-   "location": "Hamilton Central, Waikato",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-26T10:00:38Z",
-   "teaser": "Design Azure solutions & lead teams. Hands-on role blending architecture, customer engagement & delivery excellence.",
-   "classification": "Information & Communication Technology / Architects",
-   "bullets": [
-    "Flexible Work Arrangements and Work From Home",
-    "Make your mark at one of ANZ's largest and most complex technology businesses",
-    "Grow in a flexible, people-first culture with real career development"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "accredited",
-   "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/94904572",
-   "first_seen": "2026-11-26T11:16Z"
-  },
-  {
    "id": "96139092",
    "title": "Software Development Manager",
    "company": "Potentia",
@@ -3527,7 +3501,7 @@
    "arrangement": "",
    "salary": "",
    "listed": "2026-11-24T03:44:22Z",
-   "teaser": "Join our Wellington team as Field Engineer. Support diverse IT environments, grow your tech skills, work with great clients.",
+   "teaser": "Join our Wellington team as Field Engineer. On-site IT support, challenging work, great culture & career growth opportunities.",
    "classification": "Information & Communication Technology / Help Desk & IT Support",
    "bullets": [
     "Flexible Work Arrangements and Work From Home",
@@ -5546,32 +5520,6 @@
    "first_seen": "2026-11-30T15:29Z"
   },
   {
-   "id": "95871344",
-   "title": "Head of Technology",
-   "company": "Smartrak",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-13T02:02:38Z",
-   "teaser": "Join Smartrak at an exciting time: new CEO, growth ahead. Lead our technology teams, drive AI adoption and make a real impact for customers.",
-   "classification": "Information & Communication Technology / Management",
-   "bullets": [
-    "Lead technology, engineering and R&D with a seat on the SLT",
-    "Competitive package + hybrid flexibility + Volaris global network",
-    "There is growth ahead: be part of shaping Smartrak’s next chapter"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95871344",
-   "first_seen": "2026-12-04T01:42Z"
-  },
-  {
    "id": "95869805",
    "title": "Modern Work & Platform Engineer",
    "company": "The Instillery Group",
@@ -6234,28 +6182,6 @@
    "first_seen": "2026-11-28T03:26Z"
   },
   {
-   "id": "95806107",
-   "title": "Amazon Connect & AI Agent Engineer",
-   "company": "Optimate.me",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Remote",
-   "salary": "$180,000 – $200,000 per year",
-   "listed": "2026-11-10T08:14:30Z",
-   "teaser": "Lead the design, development and delivery of Amazon Connect and AI-powered contact centre solutions, from customer discovery through to production.",
-   "classification": "Information & Communication Technology / Consultants",
-   "bullets": [],
-   "categories": [
-    "mobile"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95806107",
-   "first_seen": "2026-11-29T08:44Z"
-  },
-  {
    "id": "95797164",
    "title": "Senior Developer",
    "company": "Momentum Consulting",
@@ -6280,32 +6206,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95797164",
    "first_seen": "2026-11-27T21:20Z"
-  },
-  {
-   "id": "95796343",
-   "title": "Embedded Systems Design Engineer",
-   "company": "Populous People",
-   "location": "Hawkes Bay",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-10T03:21:18Z",
-   "teaser": "Join a hugely capable team of engineers and developers - based right here in Hawkes Bay, software development for tracking wildlife across the globe!",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Opportunity to join world leading wildlife tracking engineering team",
-    "Plan, design, implement and verify new products",
-    "Bachelor level qualification required and knowledge of eng design practices"
-   ],
-   "categories": [
-    "mobile"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95796343",
-   "first_seen": "2026-11-28T19:59Z"
   },
   {
    "id": "95795349",
