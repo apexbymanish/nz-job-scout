@@ -1,11 +1,36 @@
 {
- "updated": "2026-12-05T03:06Z",
- "count": 278,
+ "updated": "2026-12-05T11:54Z",
+ "count": 277,
  "added": [
-  "96195206"
+  "95937047",
+  "96314740"
  ],
- "removed": 4,
+ "removed": 3,
  "jobs": [
+  {
+   "id": "96314740",
+   "title": "Product Manager – Ecommerce (Adobe Commerce)",
+   "company": "Les Mills",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Contract/Temp",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-12-05T07:13:22Z",
+   "teaser": "Own our global Adobe Commerce platform. Drive innovation, lead delivery and make an impact at Les Mills International.",
+   "classification": "Information & Communication Technology / Product Management & Development",
+   "bullets": [
+    "Free gym membership and LM+ Subscription"
+   ],
+   "categories": [
+    "product"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96314740",
+   "first_seen": "2026-12-05T11:54Z"
+  },
   {
    "id": "96303766",
    "title": "Engineering Manager - Wireless Networks",
@@ -4940,6 +4965,32 @@
    "first_seen": "2026-11-17T03:51Z"
   },
   {
+   "id": "95937047",
+   "title": "Head of Technology Platforms",
+   "company": "Southern Cross Health Society",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-11-17T02:50:42Z",
+   "teaser": "Shape the future of Southern Cross’s technology platforms, leading strategy and modernisation while building strong teams and foundations.",
+   "classification": "Information & Communication Technology / Management",
+   "bullets": [
+    "Own the direction and investment roadmap for enterprise technology platforms",
+    "Champion modern, secure, reliable and easy-to-use technology",
+    "Join an organisation investing in its people, technology and future"
+   ],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/95937047",
+   "first_seen": "2026-12-05T11:54Z"
+  },
+  {
    "id": "95936196",
    "title": "Integrations Engineer",
    "company": "MitoQ",
@@ -5518,32 +5569,6 @@
    "visa_mention": false,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95871344",
-   "first_seen": "2026-12-04T01:42Z"
-  },
-  {
-   "id": "95870878",
-   "title": "Security Engineer (Platform & Cloud infrastructure)",
-   "company": "Consult Recruitment",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-13T01:46:35Z",
-   "teaser": "Senior role at NZ Super Fund's Guardians: safeguard resilient cloud, network, and core infrastructure platforms.",
-   "classification": "Information & Communication Technology / Engineering - Network",
-   "bullets": [
-    "Senior Security role within Platform & Cloud infrastructure",
-    "Full time permanent role - Auckland CBD",
-    "Protect the technology behind the NZ Super Fund for future generations."
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95870878",
    "first_seen": "2026-12-04T01:42Z"
   },
   {
@@ -6309,28 +6334,6 @@
    "first_seen": "2026-11-26T20:22Z"
   },
   {
-   "id": "95794218",
-   "title": "Technical Product Manager, Core + Integrations",
-   "company": "APLY Limited",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-10T02:32:38Z",
-   "teaser": "Own the integrations roadmap, partner relationships and operating model powering APLYiD's global growth.",
-   "classification": "Information & Communication Technology / Product Management & Development",
-   "bullets": [],
-   "categories": [
-    "product"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95794218",
-   "first_seen": "2026-11-13T08:49Z"
-  },
-  {
    "id": "95793647",
    "title": "Data Engineer (Databricks)",
    "company": "Talent Army",
@@ -7077,32 +7080,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95728243",
    "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95717899",
-   "title": "Solutions Architect",
-   "company": "Randstad",
-   "location": "Wellington Central, Wellington",
-   "work_type": "Contract/Temp",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-05T07:17:36Z",
-   "teaser": "Solutions Architect to lead the technical design and architectural roadmap for the evolution of a payment application.",
-   "classification": "Information & Communication Technology / Architects",
-   "bullets": [
-    "Large Government Organisation",
-    "Experienced Solutions Architect",
-    "Initial 6-month contact role"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95717899",
-   "first_seen": "2026-11-13T08:49Z"
   }
  ]
 }
