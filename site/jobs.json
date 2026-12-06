@@ -1,9 +1,38 @@
 {
- "updated": "2026-12-06T01:27Z",
- "count": 264,
- "added": [],
- "removed": 9,
+ "updated": "2026-12-06T09:13Z",
+ "count": 262,
+ "added": [
+  "94904572",
+  "96318591"
+ ],
+ "removed": 4,
  "jobs": [
+  {
+   "id": "96318591",
+   "title": "Systems Engineer",
+   "company": "Potentia",
+   "location": "Christchurch, Canterbury",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "Base salary + Kiwsaver + Health insurance",
+   "listed": "2026-12-06T08:29:05Z",
+   "teaser": "An opportunity for a skilled Systems Engineer to work across infrastructure, cloud technologies and Microsoft environments",
+   "classification": "Information & Communication Technology / Engineering - Hardware",
+   "bullets": [
+    "Varied infrastructure role spanning cloud, networking and server environments",
+    "Play a key role in maintaining reliable, secure and high-performing systems",
+    "L & D opportunities"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "not matched",
+   "inz_name": "INNATE POTENTIAL LIMITED",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96318591",
+   "first_seen": "2026-12-06T09:13Z"
+  },
   {
    "id": "96314740",
    "title": "Product Manager – Ecommerce (Adobe Commerce)",
@@ -1944,32 +1973,6 @@
    "first_seen": "2026-11-30T04:13Z"
   },
   {
-   "id": "96195206",
-   "title": "Product Owner Digital Workplace Systems",
-   "company": "New Zealand Customs Service",
-   "location": "Wellington Central, Wellington",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "Competitive salary - 3 extra Customs leave days",
-   "listed": "2026-11-30T03:42:44Z",
-   "teaser": "Are you passionate about creating digital workplace experiences that genuinely make it easier for people to do their best work? Come join us!",
-   "classification": "Information & Communication Technology / Product Management & Development",
-   "bullets": [
-    "Shape the future of our digital workplace",
-    "Make a real impact across Customs through modern digital tools",
-    "Wellington based permanent position, handy to public transport!"
-   ],
-   "categories": [
-    "product"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96195206",
-   "first_seen": "2026-12-05T03:06Z"
-  },
-  {
    "id": "96193831",
    "title": "Senior Software Engineer",
    "company": "BrightSpark Recruitment",
@@ -2522,6 +2525,32 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96155124",
    "first_seen": "2026-11-27T03:03Z"
+  },
+  {
+   "id": "94904572",
+   "title": "Solution Architect",
+   "company": "Datacom",
+   "location": "Hamilton Central, Waikato",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-11-26T10:00:38Z",
+   "teaser": "Design Azure solutions that solve real business challenges. Lead technical teams. Shape the future of cloud architecture.",
+   "classification": "Information & Communication Technology / Architects",
+   "bullets": [
+    "Flexible Work Arrangements and Work From Home",
+    "Make your mark at one of ANZ's largest and most complex technology businesses",
+    "Grow in a flexible, people-first culture with real career development"
+   ],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "accredited",
+   "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/94904572",
+   "first_seen": "2026-12-06T09:13Z"
   },
   {
    "id": "96139092",
@@ -5348,32 +5377,6 @@
    "first_seen": "2026-11-15T23:44Z"
   },
   {
-   "id": "95896874",
-   "title": "Systems Engineer",
-   "company": "Convergence Partners",
-   "location": "Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-15T02:57:05Z",
-   "teaser": "Hands-on systems engineer, supporting business critical systems and applications",
-   "classification": "Information & Communication Technology / Engineering - Hardware",
-   "bullets": [
-    "Hands-on technical support for staff across the organisation",
-    "Maintain calibration and compliance for specialist workstations",
-    "Coach service desk teams and support IT projects to go-live"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95896874",
-   "first_seen": "2026-12-04T01:42Z"
-  },
-  {
    "id": "95891406",
    "title": "Intermediate Full-Stack Software Engineer",
    "company": "St Pierre's Sushi",
@@ -6119,8 +6122,7 @@
     "Collaborative team with real influence on technology decisions"
    ],
    "categories": [
-    "fintech",
-    "mobile"
+    "fintech"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -6699,50 +6701,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95759940",
    "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95739626",
-   "title": "Full Stack Developers (AI & Workflow Automation Focus)",
-   "company": "Flowingly",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Remote",
-   "salary": "",
-   "listed": "2026-11-06T04:25:03Z",
-   "teaser": "Join Flowingly as a Full Stack Dev! Build AI-driven workflows using React, .NET & more. 7+ yrs exp. Hybrid/remote options. Help shape the future.",
-   "classification": "Information & Communication Technology / Developers/Programmers",
-   "bullets": [],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95739626",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95737751",
-   "title": "Compliance Lead",
-   "company": "Movogo",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-06T03:37:05Z",
-   "teaser": "Shape Movogo’s compliance function across two businesses and help build strong lending governance as we scale.",
-   "classification": "Banking & Financial Services / Compliance & Risk",
-   "bullets": [],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95737751",
-   "first_seen": "2026-12-04T01:42Z"
   }
  ]
 }
