@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T19:50Z",
- "count": 273,
+ "updated": "2026-12-06T01:27Z",
+ "count": 264,
  "added": [],
- "removed": 4,
+ "removed": 9,
  "jobs": [
   {
    "id": "96314740",
@@ -962,32 +962,6 @@
    "visa_mention": false,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96251799",
-   "first_seen": "2026-12-03T00:51Z"
-  },
-  {
-   "id": "96246030",
-   "title": "Engineer – IT Service Operations",
-   "company": "Te Wananga O Aotearoa",
-   "location": "Hamilton, Waikato",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-12-02T04:11:07Z",
-   "teaser": "Engineer – IT Service Operations",
-   "classification": "Information & Communication Technology / Help Desk & IT Support",
-   "bullets": [
-    "Free health and life insurance for permanent employees.",
-    "Four extra annual leave days to celebrate Matariki and the Christmas/New Year",
-    "Tau Ora programmes that encourage wellbeing and inclusion."
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96246030",
    "first_seen": "2026-12-03T00:51Z"
   },
   {
@@ -6545,32 +6519,6 @@
    "first_seen": "2026-12-04T01:42Z"
   },
   {
-   "id": "95765396",
-   "title": "Lead Cloud Engineer",
-   "company": "Walker Smith",
-   "location": "Christchurch Central, Canterbury",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-08T23:22:17Z",
-   "teaser": "Lead a small team at Herd-i building computer vision and cloud systems for dairy. Hands-on Python, AWS and React, with Claude Code at the core.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Shape the architecture of a growing dairy-tech platform",
-    "Work with ML, IoT and operations teams to ship real systems",
-    "Own the technical direction of a small, ambitious team"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95765396",
-   "first_seen": "2026-11-27T21:20Z"
-  },
-  {
    "id": "95765251",
    "title": "Senior Security Engineer - Active Directory",
    "company": "Recruit IT",
@@ -6795,191 +6743,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95737751",
    "first_seen": "2026-12-04T01:42Z"
-  },
-  {
-   "id": "95731461",
-   "title": "Technical Strategist (Solution Architect)",
-   "company": "Propellerhead",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-06T00:43:35Z",
-   "teaser": "Help shape our technical future - architect solutions, champion strategy, deliver for clients, while working with AI in a forward-thinking environment",
-   "classification": "Information & Communication Technology / Architects",
-   "bullets": [
-    "Assist with the design, implementation, and integration of new technology",
-    "Use your understanding of coding, testing and deployment to lead and guide",
-    "Join an innovative company built on trust, learning and making meaningful impact"
-   ],
-   "categories": [
-    "other"
-   ],
-   "inz": "accredited",
-   "inz_name": "PROPELLERHEAD LIMITED",
-   "visa_mention": true,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95731461",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95731038",
-   "title": "Staff Software Engineer",
-   "company": "Kami Limited",
-   "location": "Parnell, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-06T00:23:57Z",
-   "teaser": "Provide technical leadership in a modern full-stack environment powering much-loved EdTech products used by 70M+ users worldwide",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Global company in rapid growth mode",
-    "Health insurance, free lunches, snacks and unlimited coffee!",
-    "Hybrid role, with onsite car-parking"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "accredited",
-   "inz_name": "KAMI HOLDINGS LIMITED",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95731038",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95730994",
-   "title": "Senior Software Engineer",
-   "company": "Kami Limited",
-   "location": "Parnell, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-06T00:22:06Z",
-   "teaser": "Be a Senior Full Stack Engineer in a world-class engineering team shipping impactful tools for over 70 million teachers and students!",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Global company in rapid growth mode",
-    "Health insurance, free lunches, snacks and unlimited coffee!",
-    "High impact role working with the latest tech stack"
-   ],
-   "categories": [
-    "fintech",
-    "server"
-   ],
-   "inz": "accredited",
-   "inz_name": "KAMI HOLDINGS LIMITED",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95730994",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95729054",
-   "title": "Intermediate Full Stack Web Engineer",
-   "company": "Sunstone Talent",
-   "location": "Christchurch Central, Canterbury",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "$100k-$130k+ScaleUp+ModernOffices+Flexible",
-   "listed": "2026-11-05T22:21:58Z",
-   "teaser": "An exciting growing SaaS company is looking for a Full Stack Web Engineer to join their modern, growing scale-up company contact Paul today :-)",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Love working in React, TypeScript, Python? Developing SaaS products?",
-    "You'll love front end web development but also like backend challenges",
-    "Work on building leading edge SaaS / cloud products that help people :-)"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95729054",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95728735",
-   "title": "Full stack developer with experience in Financial systems",
-   "company": "Elephant Bytes Limited",
-   "location": "Ellerslie, Auckland",
-   "work_type": "Contract/Temp",
-   "arrangement": "Hybrid",
-   "salary": "$125 per hour",
-   "listed": "2026-11-05T21:56:16Z",
-   "teaser": "Join a growing fintech team to modernise financial services applications. Contract role with competitive rates & professional development.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "engineering + finance: build real systems for a major financial client",
-    "Growing start-up with room to grow your role"
-   ],
-   "categories": [
-    "fintech",
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95728735",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95728343",
-   "title": "Senior Product Manager",
-   "company": "Talent Army",
-   "location": "Wellington",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-05T20:56:36Z",
-   "teaser": "Join an established NZ fintech as a Product Manager, taking ownership of a key product area and helping shape a more modern, automated platform.",
-   "classification": "Information & Communication Technology / Product Management & Development",
-   "bullets": [
-    "Own a key product area within an established NZ fintech",
-    "Work closely with engineering, design and operations",
-    "Wellington, Modernisation, automation & AI"
-   ],
-   "categories": [
-    "fintech",
-    "product"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95728343",
-   "first_seen": "2026-11-13T08:49Z"
-  },
-  {
-   "id": "95728243",
-   "title": "Full Stack Developer",
-   "company": "Intercoll Services Limited",
-   "location": "Avondale, Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "$120k - $140k + Kiwisaver + free parking",
-   "listed": "2026-11-05T20:43:33Z",
-   "teaser": "Build and improve digital software solutions across the full stack for a Trans-Tasman business.",
-   "classification": "Information & Communication Technology / Developers/Programmers",
-   "bullets": [
-    "Join a fast-growing trans-Tasman company",
-    "Work across the full stack: Android, web, .NET and Azure",
-    "Say goodbye to city traffic and overpriced parking – we're local!"
-   ],
-   "categories": [
-    "mobile",
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95728243",
-   "first_seen": "2026-11-13T08:41Z"
   }
  ]
 }
