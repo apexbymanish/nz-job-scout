@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-07T05:55Z",
- "count": 267,
+ "updated": "2026-12-07T18:19Z",
+ "count": 265,
  "added": [
-  "96321669",
-  "96325159",
-  "96325484",
-  "96326325",
-  "96326327",
-  "96326466",
-  "96327037",
-  "96327246",
-  "96327360"
+  "95978872",
+  "95979574"
  ],
- "removed": 10,
+ "removed": 4,
  "jobs": [
   {
    "id": "96327360",
@@ -1869,32 +1862,6 @@
    "first_seen": "2026-12-01T06:01Z"
   },
   {
-   "id": "96217944",
-   "title": "AI Enablement Lead",
-   "company": "Airways New Zealand",
-   "location": "Burnside, Canterbury",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-12-01T03:46:32Z",
-   "teaser": "Build and lead AI adoption at Airways. 12-month fixed term in Christchurch, turning good ideas into AI solutions people use.",
-   "classification": "Information & Communication Technology / Other",
-   "bullets": [
-    "New, hands-on role leading AI adoption in a safety-critical SOE",
-    "Approved AI platforms already in place to build on",
-    "Hybrid, Flexible working, and vast learning opportunities"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96217944",
-   "first_seen": "2026-12-01T06:01Z"
-  },
-  {
    "id": "96215826",
    "title": "Development Technical Lead Contract",
    "company": "placeMe IT Recruitment",
@@ -3025,32 +2992,6 @@
    "first_seen": "2026-11-25T19:18Z"
   },
   {
-   "id": "96117103",
-   "title": "Platform Engineer - Operational Technology",
-   "company": "Auckland Transport",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-25T06:35:31Z",
-   "teaser": "Engineer the technology platforms that help keep Auckland moving",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Engineer the technology platforms that help keep Auckland moving",
-    "Work across Hyper-V, Azure, automation and Infrastructure as Code",
-    "Modernise critical platforms with a focus on resilience, security & performance"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96117103",
-   "first_seen": "2026-11-25T09:13Z"
-  },
-  {
    "id": "96116003",
    "title": "CONTRACT - Technical Lead - Java / Spring Boot | Auckland | 12 Months",
    "company": "Datacom",
@@ -3516,8 +3457,7 @@
     "Make your mark in a growing company"
    ],
    "categories": [
-    "fintech",
-    "server"
+    "fintech"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -4755,20 +4695,46 @@
    "first_seen": "2026-11-19T01:30Z"
   },
   {
-   "id": "95979190",
-   "title": "ICT Systems Engineer",
-   "company": "Whangarei District Council",
-   "location": "Whangarei Central, Northland",
+   "id": "95979574",
+   "title": "Network Engineer",
+   "company": "RWA People",
+   "location": "Auckland CBD, Auckland",
    "work_type": "Full time",
    "arrangement": "",
    "salary": "",
-   "listed": "2026-11-18T22:31:14Z",
-   "teaser": "Opportunity for an experienced ICT Systems Engineer to work on a variety of innovative projects for a progressive, community focused organisation.",
+   "listed": "2026-11-18T22:59:08Z",
+   "teaser": "Hands-on Network Engineer role across WiFi, networking & voice tech, with growth, training, and real impact in a tight team.",
    "classification": "Information & Communication Technology / Engineering - Network",
    "bullets": [
-    "Working from our new purposed built facility in Central Whangarei",
-    "Competitive Salary + Annual Review + Kiwisaver",
-    "Benefits Include: Medical Insurance | Life Insurance | Flexible Working Options"
+    "Upskill with funded certs, training, and receiving hands-on mentorship",
+    "Work across WiFi, networking & voice in a varied, hands-on role",
+    "Join a growing MSP with real career development opportunities"
+   ],
+   "categories": [
+    "mobile"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/95979574",
+   "first_seen": "2026-12-07T18:19Z"
+  },
+  {
+   "id": "95978872",
+   "title": "Senior Data Engineer",
+   "company": "Hays Recruitment",
+   "location": "Wellington",
+   "work_type": "Contract/Temp",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-18T21:56:02Z",
+   "teaser": "2x Senior level Data Engineer positions - 12-month contract - Wellington based",
+   "classification": "Information & Communication Technology / Database Development & Administration",
+   "bullets": [
+    "12 month contract role",
+    "Wellington based",
+    "Weekly payment"
    ],
    "categories": [
     "fintech"
@@ -4777,8 +4743,8 @@
    "inz_name": "",
    "visa_mention": false,
    "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95979190",
-   "first_seen": "2026-11-19T01:30Z"
+   "url": "https://www.seek.co.nz/job/95978872",
+   "first_seen": "2026-12-07T18:19Z"
   },
   {
    "id": "95978749",
@@ -5454,8 +5420,7 @@
     "Growth opportunities, supportive leadership, social team"
    ],
    "categories": [
-    "mobile",
-    "server"
+    "mobile"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -6808,32 +6773,6 @@
    "visa_mention": false,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95760540",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95759940",
-   "title": "Senior Full Stack Web Engineer",
-   "company": "Sunstone Talent",
-   "location": "Christchurch Central, Canterbury",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "$140k-$170k+ScaleUp+ModernOffices",
-   "listed": "2026-11-07T15:41:14Z",
-   "teaser": "An exciting growing SaaS company is looking for a Senior Full Stack Web Engineer to join their modern, growing scale-up company contact Paul today :-)",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Love working in React, TypeScript, Python? Developing SaaS products?",
-    "Love full stack web dev? Enjoy solving engineering problems at scale?",
-    "Work on building leading edge SaaS / cloud products that help people :-)"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95759940",
    "first_seen": "2026-11-13T08:41Z"
   }
  ]
