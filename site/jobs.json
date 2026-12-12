@@ -1,22 +1,10 @@
 {
- "updated": "2026-12-11T15:01Z",
- "count": 244,
+ "updated": "2026-12-12T07:36Z",
+ "count": 241,
  "added": [
-  "96074332",
-  "96104500",
-  "96357453",
-  "96416032",
-  "96416058",
-  "96416069",
-  "96416076",
-  "96416088",
-  "96416099",
-  "96417315",
-  "96420191",
-  "96420722",
-  "96431300"
+  "96103355"
  ],
- "removed": 21,
+ "removed": 4,
  "jobs": [
   {
    "id": "96431300",
@@ -4041,6 +4029,28 @@
    "first_seen": "2026-12-11T15:01Z"
   },
   {
+   "id": "96103355",
+   "title": "Commercial Lead",
+   "company": "Starfish Consulting",
+   "location": "Wellington",
+   "work_type": "Contract/Temp",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-24T23:16:20Z",
+   "teaser": "Commercial Lead",
+   "classification": "Information & Communication Technology / Other",
+   "bullets": [],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96103355",
+   "first_seen": "2026-12-12T07:36Z"
+  },
+  {
    "id": "96102863",
    "title": "Full Stack Developer",
    "company": "Ostitech Limited",
@@ -6121,102 +6131,6 @@
    "visa_mention": true,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95869798",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95845603",
-   "title": "Senior Product Designer",
-   "company": "Generate Investment Holdings Limited",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-12T01:51:10Z",
-   "teaser": "Shape exceptional digital experiences at Generate. Lead end-to-end product design, influence strategy and create meaningful customer impact.",
-   "classification": "Banking & Financial Services / Funds Management",
-   "bullets": [
-    "Own end-to-end product design and shape innovative digital experiences.",
-    "Influence product strategy and make a meaningful impact on customer outcomes.",
-    "Champion design excellence, mentor and innovate."
-   ],
-   "categories": [
-    "uiux"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95845603",
-   "first_seen": "2026-11-13T08:49Z"
-  },
-  {
-   "id": "95843599",
-   "title": "Senior Front-End Engineer",
-   "company": "Biomatters",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-12T01:08:16Z",
-   "teaser": "Drive the architecture and technical direction of a sophisticated web application used by scientists worldwide.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [],
-   "categories": [
-    "mobile"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95843599",
-   "first_seen": "2026-11-13T08:41Z"
-  },
-  {
-   "id": "95843227",
-   "title": "Product Manager",
-   "company": "Stickybeak",
-   "location": "Kingsland, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-11-12T00:38:47Z",
-   "teaser": "Hands-on product role at a global start-up. See projects through to release and run your own stream of enhancements that reach customers.",
-   "classification": "Information & Communication Technology / Product Management & Development",
-   "bullets": [
-    "A role for finishers: take work over the line and into customers' hands",
-    "Close to the build and close to the customer",
-    "A global team and a product used around the world"
-   ],
-   "categories": [
-    "product"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95843227",
-   "first_seen": "2026-11-28T03:26Z"
-  },
-  {
-   "id": "95840276",
-   "title": "Senior .Net Developer | to $165k + Benefits",
-   "company": "Enterprise Technology Recruitment",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "$150,000 – $165,000 per year",
-   "listed": "2026-11-11T21:47:48Z",
-   "teaser": "Love solving complex engineering problems? Build scalable .NET solutions, embrace AI-assisted development, and influence modern cloud architecture.",
-   "classification": "Information & Communication Technology / Developers/Programmers",
-   "bullets": [],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95840276",
    "first_seen": "2026-11-13T08:41Z"
   }
  ]
