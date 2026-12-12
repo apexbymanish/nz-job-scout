@@ -1,37 +1,11 @@
 {
- "updated": "2026-12-12T07:36Z",
- "count": 241,
+ "updated": "2026-12-12T23:24Z",
+ "count": 240,
  "added": [
-  "96103355"
+  "96105619"
  ],
- "removed": 4,
+ "removed": 2,
  "jobs": [
-  {
-   "id": "96431300",
-   "title": "Network Security Engineer",
-   "company": "Johnson Controls",
-   "location": "Onehunga, Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-12-11T13:03:28Z",
-   "teaser": "Lead Zero Trust transformation. Shape global enterprise security with cutting-edge Zscaler tech.",
-   "classification": "Information & Communication Technology / Security",
-   "bullets": [
-    "Enjoy competitive compensation and benefits package",
-    "On-the-job and cross-training opportunities in a collaborative team environment",
-    "Dedication to safety through our Zero Harm policy"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96431300",
-   "first_seen": "2026-12-11T15:01Z"
-  },
   {
    "id": "96420722",
    "title": "Systems Engineer",
@@ -3766,6 +3740,7 @@
     "Opportunity based in Auckland with hybrid flexibility"
    ],
    "categories": [
+    "mobile",
     "server"
    ],
    "inz": "unchecked",
@@ -3793,7 +3768,8 @@
    ],
    "categories": [
     "fintech",
-    "mobile"
+    "mobile",
+    "server"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -3903,6 +3879,32 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96106195",
    "first_seen": "2026-11-25T09:13Z"
+  },
+  {
+   "id": "96105619",
+   "title": "Corporate Applications Team Lead",
+   "company": "Fletcher Construction",
+   "location": "Penrose, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-25T01:13:37Z",
+   "teaser": "Own our corporate applications, lead a hands-on team and improve how technology supports the business.",
+   "classification": "Information & Communication Technology / Management",
+   "bullets": [
+    "Lead application support, service ownership and system improvements",
+    "Help build Fletcher Construction’s new in-house technology capability",
+    "Shape the team, services and tools you’ll work with"
+   ],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96105619",
+   "first_seen": "2026-12-12T23:24Z"
   },
   {
    "id": "96105454",
@@ -5745,7 +5747,6 @@
     "Engineering Autonomy | Reusable Design Systems | Shape AI Development Practices"
    ],
    "categories": [
-    "mobile",
     "server"
    ],
    "inz": "unchecked",
@@ -5886,28 +5887,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95940295",
    "first_seen": "2026-11-17T12:44Z"
-  },
-  {
-   "id": "95938661",
-   "title": "Principal Software Engineer",
-   "company": "Amazing Life NZ",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "$160,000 – $190,000 per year",
-   "listed": "2026-11-17T03:34:32Z",
-   "teaser": "A hands-on Principal role building the shared foundations of our Node and AWS platform, in a new Auckland team led by ex-Pushpay engineers.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95938661",
-   "first_seen": "2026-11-17T03:51Z"
   },
   {
    "id": "95938338",
