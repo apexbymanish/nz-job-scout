@@ -1,24 +1,223 @@
 {
- "updated": "2026-12-14T01:55Z",
- "count": 239,
+ "updated": "2026-12-14T16:47Z",
+ "count": 243,
  "added": [
-  "96084703",
-  "96155967",
-  "96447130",
-  "96447153",
-  "96448429",
-  "96448480",
-  "96448488",
-  "96448696",
-  "96449088",
-  "96449403",
-  "96449536",
-  "96449630",
-  "96449910",
-  "96449975"
+  "96115996",
+  "96452757",
+  "96453575",
+  "96454087",
+  "96455226",
+  "96455538",
+  "96457119",
+  "96457851",
+  "96468479"
  ],
- "removed": 9,
+ "removed": 5,
  "jobs": [
+  {
+   "id": "96468479",
+   "title": "Senior Developer .NET C#",
+   "company": "Datacom",
+   "location": "Tauranga Central, Bay of Plenty",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-12-14T15:51:36Z",
+   "teaser": "Lead software development with AI tools. Grow your skills, impact enterprise solutions, brilliant team culture.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Flexible Work Arrangements and Work From Home",
+    "Make your mark at one of ANZ's largest and most complex technology businesses",
+    "Grow in a flexible, people-first culture with real career development"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "accredited",
+   "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96468479",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96457851",
+   "title": "Product Manager",
+   "company": "Abercrombie & Kent",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-12-14T05:17:03Z",
+   "teaser": "Shape exceptional travel products, build influential partnerships and drive commercial success with a leader in luxury travel.",
+   "classification": "Hospitality & Tourism / Management",
+   "bullets": [
+    "Well established luxury travel company with over 60 years experience",
+    "Opportunities to grow and progress your career within the Travel Industry",
+    "Paid Parental Leave, extra Wellbeing leave and staff travel discounts & benefits"
+   ],
+   "categories": [
+    "product"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96457851",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96457119",
+   "title": "GTM Enablement Lead",
+   "company": "Datacom",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-12-14T04:45:23Z",
+   "teaser": "Drive product launches & customer adoption. Shape how Kiwi businesses experience our payroll software.",
+   "classification": "Information & Communication Technology / Product Management & Development",
+   "bullets": [
+    "Flexible Work Arrangements and Work From Home",
+    "Make your mark at one of ANZ's largest and most complex technology businesses",
+    "Grow in a flexible, people-first culture with real career development"
+   ],
+   "categories": [
+    "fintech"
+   ],
+   "inz": "accredited",
+   "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96457119",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96455538",
+   "title": "Senior Network Engineer",
+   "company": "Spectrum Consulting",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "",
+   "listed": "2026-12-14T04:08:35Z",
+   "teaser": "This role is a hybrid of high-level technical delivery, architectural influence, and mentorship.",
+   "classification": "Information & Communication Technology / Engineering - Network",
+   "bullets": [
+    "We pay for your training if you want to stay at the leading edge.",
+    "Monthly Gym Subsidy and Spotify Premium."
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96455538",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96455226",
+   "title": "Senior Cloud Infrastructure Engineer",
+   "company": "Randstad",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "Hybrid",
+   "salary": "Attractive package, Professional Growth",
+   "listed": "2026-12-14T03:42:09Z",
+   "teaser": "Senior Cloud Infrastructure Engineer in North Shore, Auckland. Lead Azure environments, Terraform IaC, and hands-on agentic AI models.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [
+    "Lead Azure cloud infrastructure and implement hands-on agentic AI models",
+    "Senior technical role with a leading organization in North Shore, Auckland",
+    "Blend enterprise Microsoft architecture with modern AI-driven automation"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": true,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96455226",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96454087",
+   "title": "Software Development Lead",
+   "company": "Crescent Consulting",
+   "location": "Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-12-14T03:10:16Z",
+   "teaser": "Join an established real-time data business with international clients. Lead a remote development team in a new, hands-on role in the Christchurch CBD",
+   "classification": "Information & Communication Technology / Developers/Programmers",
+   "bullets": [
+    "Newly created leadership role with real influence over technical direction",
+    "Established international real-time data business with a growing team",
+    "Modern CBD office"
+   ],
+   "categories": [
+    "mobile",
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": true,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96454087",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96453575",
+   "title": "Software Development Lead",
+   "company": "Crescent Consulting",
+   "location": "Christchurch Central, Canterbury",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-12-14T02:54:26Z",
+   "teaser": "Join an established real-time data business with international clients. Lead a remote development team in a new, hands-on role in the Christchurch CBD",
+   "classification": "Information & Communication Technology / Team Leaders",
+   "bullets": [
+    "Newly created leadership role with real influence over technical direction",
+    "Established international real-time data business with a growing team",
+    "Modern CBD office"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96453575",
+   "first_seen": "2026-12-14T16:47Z"
+  },
+  {
+   "id": "96452757",
+   "title": "Data Engineer - CONTRACT",
+   "company": "Robert Half",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Contract/Temp",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-12-14T02:29:26Z",
+   "teaser": "Contract opportunity for someone with strong Snowflake, dbt and SQL skills, in delivering data migration projects.",
+   "classification": "Information & Communication Technology / Engineering - Software",
+   "bullets": [],
+   "categories": [
+    "server"
+   ],
+   "inz": "unchecked",
+   "inz_name": "",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96452757",
+   "first_seen": "2026-12-14T16:47Z"
+  },
   {
    "id": "96449975",
    "title": "Senior Cloud Operations Engineer (Security Focus)",
@@ -421,7 +620,8 @@
    "classification": "Information & Communication Technology / Other",
    "bullets": [],
    "categories": [
-    "fintech"
+    "fintech",
+    "server"
    ],
    "inz": "accredited",
    "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
@@ -443,7 +643,8 @@
    "classification": "Information & Communication Technology / Other",
    "bullets": [],
    "categories": [
-    "fintech"
+    "fintech",
+    "server"
    ],
    "inz": "accredited",
    "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
@@ -974,7 +1175,7 @@
    "arrangement": "Hybrid",
    "salary": "",
    "listed": "2026-12-09T23:32:20Z",
-   "teaser": "Lead cloud infrastructure on RHEL & OpenShift. Mentor engineers, drive automation & shape platform strategy with competitive benefits.",
+   "teaser": "Lead cloud containers platform. Mentor engineers. Flexible work. Competitive benefits. Make real impact.",
    "classification": "Information & Communication Technology / Networks & Systems Administration",
    "bullets": [
     "Flexible Work Arrangements and Work From Home",
@@ -1549,8 +1750,7 @@
     "Based in a region where you can build an exceptional life"
    ],
    "categories": [
-    "mobile",
-    "server"
+    "mobile"
    ],
    "inz": "unchecked",
    "inz_name": "",
@@ -2180,32 +2380,6 @@
    "first_seen": "2026-12-04T13:38Z"
   },
   {
-   "id": "96295966",
-   "title": "Data Engineer - AI",
-   "company": "RWA People",
-   "location": "Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "Competitive",
-   "listed": "2026-12-04T03:22:12Z",
-   "teaser": "Looking for a Junior and Intermediate Data Engineers - with AI inclusion. 5 days",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Data Engineer + AI experience (training available)",
-    "Junior and Intermediate roles available",
-    "5 days on site at East Tamaki with flexibilitty around hours"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96295966",
-   "first_seen": "2026-12-04T13:38Z"
-  },
-  {
    "id": "96294954",
    "title": "Software Engineer – UX/UI & C++ Development",
    "company": "Edison Darby Limited",
@@ -2382,32 +2556,6 @@
    "visa_mention": false,
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96291487",
-   "first_seen": "2026-12-04T01:42Z"
-  },
-  {
-   "id": "96290875",
-   "title": "Principal Engineer - Cloud & Infrastructure",
-   "company": "Momentum Consulting",
-   "location": "Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-12-04T00:26:04Z",
-   "teaser": "Become the senior technical authority for cloud & infrastructure at a large NZ brand, setting standards across Azure, AWS/GCP & hybrid environments.",
-   "classification": "Information & Communication Technology / Engineering - Network",
-   "bullets": [
-    "Own technical direction for cloud, infrastructure, storage, databases and backup",
-    "Lead AI-enabled engineering and AIOps to improve resilience and reduce cost",
-    "Auckland based, technical leadership role with no direct reports"
-   ],
-   "categories": [
-    "server"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96290875",
    "first_seen": "2026-12-04T01:42Z"
   },
   {
@@ -2898,58 +3046,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96237777",
    "first_seen": "2026-12-04T01:42Z"
-  },
-  {
-   "id": "96236441",
-   "title": "Lead Integration Consultant",
-   "company": "Theta",
-   "location": "Auckland CBD, Auckland",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-12-01T22:44:49Z",
-   "teaser": "Lead enterprise integration projects with Azure Integration Services (AIS), shaping solutions that deliver real business value.",
-   "classification": "Information & Communication Technology / Consultants",
-   "bullets": [
-    "Variety of exciting projects and key customers",
-    "Join a supportive and inclusive work environment that values growth and learn",
-    "Excellent benefits, flexible hybrid working model, superb company culture"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "accredited",
-   "inz_name": "THETA SYSTEMS LIMITED / THETA MANAGEMENT LIMITED",
-   "visa_mention": true,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96236441",
-   "first_seen": "2026-12-02T02:21Z"
-  },
-  {
-   "id": "96236113",
-   "title": "Lead Integration Consultant",
-   "company": "Theta",
-   "location": "Wellington Central, Wellington",
-   "work_type": "Full time",
-   "arrangement": "Hybrid",
-   "salary": "",
-   "listed": "2026-12-01T22:09:09Z",
-   "teaser": "Lead enterprise integration projects with Azure Integration Services (AIS), shaping solutions that deliver real business value.",
-   "classification": "Information & Communication Technology / Consultants",
-   "bullets": [
-    "Variety of exciting projects and key customers",
-    "Join a supportive and inclusive work environment that values growth and learning",
-    "Excellent benefits, flexible hybrid working model, superb company culture"
-   ],
-   "categories": [
-    "fintech"
-   ],
-   "inz": "accredited",
-   "inz_name": "THETA SYSTEMS LIMITED / THETA MANAGEMENT LIMITED",
-   "visa_mention": true,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/96236113",
-   "first_seen": "2026-12-02T02:21Z"
   },
   {
    "id": "96236029",
@@ -3745,7 +3841,7 @@
    "arrangement": "Hybrid",
    "salary": "",
    "listed": "2026-11-26T10:00:38Z",
-   "teaser": "Design cutting-edge Azure solutions. Lead teams. Shape customer outcomes. Hands-on technical leadership role.",
+   "teaser": "Design sophisticated Azure solutions. Lead technical teams. Make real impact on complex business challenges.",
    "classification": "Information & Communication Technology / Architects",
    "bullets": [
     "Flexible Work Arrangements and Work From Home",
@@ -3917,6 +4013,32 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/96116003",
    "first_seen": "2026-11-25T09:13Z"
+  },
+  {
+   "id": "96115996",
+   "title": "CONTRACT - Senior Developer - Application Integration | Auckland | 12 Months",
+   "company": "Datacom",
+   "location": "Auckland CBD, Auckland",
+   "work_type": "Full time",
+   "arrangement": "",
+   "salary": "",
+   "listed": "2026-11-25T06:00:11Z",
+   "teaser": "Senior Developer role. 12-month contract. Expert in Java, Spring Boot & API integration. Work with top tech stack.",
+   "classification": "Information & Communication Technology / Developers/Programmers",
+   "bullets": [
+    "Flexible Work Arrangements and Work From Home",
+    "Make your mark at one of ANZ's largest and most complex technology businesses",
+    "Grow in a flexible, people-first culture with real career development"
+   ],
+   "categories": [
+    "server"
+   ],
+   "inz": "accredited",
+   "inz_name": "DATACOM NEW ZEALAND LIMITED (+4 other Datacom entities)",
+   "visa_mention": false,
+   "visa_negative": false,
+   "url": "https://www.seek.co.nz/job/96115996",
+   "first_seen": "2026-12-14T16:47Z"
   },
   {
    "id": "96113187",
@@ -6076,32 +6198,6 @@
    "visa_negative": false,
    "url": "https://www.seek.co.nz/job/95904412",
    "first_seen": "2026-11-15T23:44Z"
-  },
-  {
-   "id": "95891406",
-   "title": "Intermediate Full-Stack Software Engineer",
-   "company": "St Pierre's Sushi",
-   "location": "Epsom, Auckland",
-   "work_type": "Full time",
-   "arrangement": "",
-   "salary": "",
-   "listed": "2026-11-14T03:06:47Z",
-   "teaser": "Build mission-critical web apps and data integrations for an iconic NZ brand. Advance your engineering career with our expanding business.",
-   "classification": "Information & Communication Technology / Engineering - Software",
-   "bullets": [
-    "Build, scale, and optimise core business applications and internal software.",
-    "Join a fast-growing national brand supporting 88+ retail locations across NZ.",
-    "Enjoy competitive pay, great company culture, and direct technical mentorship."
-   ],
-   "categories": [
-    "mobile"
-   ],
-   "inz": "unchecked",
-   "inz_name": "",
-   "visa_mention": false,
-   "visa_negative": false,
-   "url": "https://www.seek.co.nz/job/95891406",
-   "first_seen": "2026-11-14T09:26Z"
   }
  ]
 }
